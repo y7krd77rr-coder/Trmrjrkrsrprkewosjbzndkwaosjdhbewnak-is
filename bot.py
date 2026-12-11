@@ -35,7 +35,7 @@ from flask import Flask
 # ══════════════════════════════════════════════════════════════════
 #  CONFIG
 # ══════════════════════════════════════════════════════════════════
-TOKEN = '9138339993:AAF_mR9Yzgdy83-HwhSmWfkjJYR0uWllu28'
+TOKEN = '8667377952:AAH9VbQvY1UGR6vwS9JWUrTSWCkQuEJY9fY'
 OWNER_ID = 7643191802
 ADMIN_ID = 7643191802
 OWNER_USERNAME = '@y7_krd'
