@@ -599,7 +599,7 @@ TX_UPLOAD_BAD = """<blockquote><tg-emoji emoji-id="6305371560895059256">❌</tg-
 TX_LIMIT = """<blockquote><tg-emoji emoji-id="5212922083419364493">🔒</tg-emoji> <b>ꜰɪʟᴇ ʟɪᴍɪᴛ ʀᴇᴀᴄʜᴇᴅ</b>
 <tg-emoji emoji-id="5447389837076231920">📁</tg-emoji> ʏᴏᴜ ᴀʟʀᴇᴀᴅʏ ʜᴏꜱᴛ <b>{files}</b> ᴏꜰ <b>{limit}</b> ᴀʟʟᴏᴡᴇᴅ ꜰɪʟᴇꜱ.
 <tg-emoji emoji-id="5467406098367521267">👑</tg-emoji> ᴘʀᴇᴍɪᴜᴍ ɢɪᴠᴇꜱ ʏᴏᴜ <b>{sub}</b> ꜱʟᴏᴛꜱ.
-<tg-emoji emoji-id="5445276884965291212">🎧</tg-emoji> ᴄᴏɴᴛᴀᴄᴛ @ᴜʙᴀɪᴅᴜʟʟᴀʜxᴠᴇʀꜱᴇ</blockquote>"""
+<tg-emoji emoji-id="5445276884965291212">🎧</tg-emoji> ᴄᴏɴᴛᴀᴄᴛ @y7_krd</blockquote>"""
 
 TX_FILES_EMPTY = """<blockquote><tg-emoji emoji-id="5447282724886839705">📂</tg-emoji> <b>ɴᴏ ꜰɪʟᴇꜱ ʏᴇᴛ</b>
 <tg-emoji emoji-id="6305440508005062013">ℹ️</tg-emoji> ᴜᴘʟᴏᴀᴅ ʏᴏᴜʀ ꜰɪʀꜱᴛ ʙᴏᴛ ᴀɴᴅ ɪᴛ ᴡɪʟʟ ᴀᴘᴘᴇᴀʀ ʜᴇʀᴇ.</blockquote>"""
@@ -770,7 +770,7 @@ TX_PLAN = """<blockquote><tg-emoji emoji-id="5467406098367521267">👑</tg-emoji
 <tg-emoji emoji-id="5447389837076231920">📁</tg-emoji> ʏᴏᴜʀ ꜱʟᴏᴛꜱ: <b>{limit}</b>
 <tg-emoji emoji-id="5805429164253123352">🕐</tg-emoji> ᴇxᴘɪʀʏ: <b>{exp}</b>
 <b>━━━━━━━━━━━━━━━━━━</b>
-<tg-emoji emoji-id="5445276884965291212">🎧</tg-emoji> ᴜᴘɢʀᴀᴅᴇ: @ᴜʙᴀɪᴅᴜʟʟᴀʜxᴠᴇʀꜱᴇ</blockquote>"""
+<tg-emoji emoji-id="5445276884965291212">🎧</tg-emoji> ᴜᴘɢʀᴀᴅᴇ: @y7_krd</blockquote>"""
 
 TX_REF = """<blockquote><tg-emoji emoji-id="5377599075237502153">🎟</tg-emoji> <b>ʀᴇꜰᴇʀʀᴀʟ ᴘʀᴏɢʀᴀᴍ</b> <tg-emoji emoji-id="5190405730254995428">✨</tg-emoji>
 <b>────────────────────</b>
@@ -902,7 +902,7 @@ TX_AI_SAVED = """<blockquote><tg-emoji emoji-id="5213395028038132311">✅</tg-em
 <tg-emoji emoji-id="6305567793655846316">▶️</tg-emoji> ʀᴜɴ ɪᴛ ᴡɪᴛʜ <code>run {name}</code></blockquote>"""
 
 TX_SUPPORT = """<blockquote><tg-emoji emoji-id="5445276884965291212">🎧</tg-emoji> <b>ᴄᴏɴᴛᴀᴄᴛ ᴏᴡɴᴇʀ</b>
-<tg-emoji emoji-id="6305567931094799326">👤</tg-emoji> @ᴜʙᴀɪᴅᴜʟʟᴀʜxᴠᴇʀꜱᴇ
+<tg-emoji emoji-id="6305567931094799326">👤</tg-emoji> @y7_krd
 <tg-emoji emoji-id="6305440508005062013">ℹ️</tg-emoji> <i>ʀᴇᴘʟʏ ᴛɪᴍᴇ ɪꜱ ᴜꜱᴜᴀʟʟʏ ᴜɴᴅᴇʀ ᴀɴ ʜᴏᴜʀ.</i></blockquote>"""
 
 TX_MAINT = """<blockquote><tg-emoji emoji-id="6305523473888318717">⚙️</tg-emoji> <b>ᴍᴀɪɴᴛᴇɴᴀɴᴄᴇ</b>
