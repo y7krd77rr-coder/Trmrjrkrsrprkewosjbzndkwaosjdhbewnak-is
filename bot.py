@@ -121,7 +121,7 @@ live logs, auto-restart, crash reports, AI code review and one-click deploys.</p
 <div class="tile"><b>Full control</b><span>Env vars, requirements, editor, terminal</span></div>
 <div class="tile"><b>AI built in</b><span>Generate, fix and review code instantly</span></div>
 </div>
-<a class="btn" href="https://t.me/@dev_y7_krd">Open @KBraintree_b_bbot</a>
+<a class="btn" href="https://t.me/@dev_y7_krd">Open @dev_y7_krd</a>
 <div class="stats">running processes: {{RUNNING}} &nbsp;·&nbsp; users: {{USERS}}</div>
 </div></body></html>"""
 
